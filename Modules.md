@@ -6,9 +6,9 @@ Here is an example for the basic structure of a module, as used a lot in the cod
 const SomeModule = ( function() {
 
   /**
-      * Module to do something
-      *
-      */
+   * Module to do something
+   *
+   */
 
   'use strict';
 
