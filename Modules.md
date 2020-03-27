@@ -10,6 +10,11 @@ const SomeModule = ( function() {
   /**
    * Module to do something
    *
+   * "launch" provides the optional ability to setup something on app start
+   *
+   * "draw" triggers the presenter and view and is the main method for
+   * other modules to call
+   *
    */
 
   'use strict';
@@ -41,7 +46,7 @@ const SomeModule = ( function() {
     doSomethingOnAppLaunch();
   }
 
-  function draw( options ) {
+  function draw( which, options ) {
     view( presenter( which, options ) );
   }
 
