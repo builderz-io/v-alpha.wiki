@@ -11,6 +11,14 @@ VCore gets and sets things that are needed to deal with data and visualize it. T
 
 Many of these Methods use other clever open source Javascript libraries, see dependencies below, but also use custom written code. For example the methods for DOM manipulation. Creating these wrapper-methods allows to build user interfaces and exchange or add dependencies without effecting what has been build so far. The wrappers somewhat "normalize" all frameworks to be accessible through the same syntax.
 
+## Entities
+
+VCore provides a concept for user name creation. When a user enters a new name for their own account or an associated account, the name is cast with a unique 4-digit tag (#3464), following some rules for readability.
+
+## Chat message interpreter
+
+VCore can interpret chat messages as transaction. The `setRoute` method is responsible for this.
+
 ## Method Parameters
 
 Almost all methods have this structure:
