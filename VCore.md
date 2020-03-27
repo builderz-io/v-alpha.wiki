@@ -47,11 +47,22 @@ V.setNode( 'body', {
 ```
 
 ```javascript
-// This will get an existing entity by a wallet address, which has been
-// previously stored in the app's state (e.g. when the user unlocked a wallet).
+/**
+ * This will get an existing entity by a wallet address, which has been
+ * previously stored in the app's state (e.g. when the user unlocked a wallet),
+ * and then place the name into a div, then into a node with the class "username".
+ */
 
-const activeAddress = V.getState( 'activeAddress' );
-const entity = await V.getEntity( 'by address', activeAddress );
+async function drawUserName() {
+  const activeAddress = V.getState( 'activeAddress' );
+  const entity = await V.getEntity( 'by address', activeAddress );
+  cont $targetNode = getNode( '.username' );
+  const $div = V.castNode( {
+     tag: 'div',
+     html: entity.name
+  } )
+  V.setNode($targetNode, $niceBlueCircle);
+}
 ```
 
 ## Dependencies
