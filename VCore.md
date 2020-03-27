@@ -128,8 +128,8 @@ getContractState();
 
 ## Dependencies
 
-JS Cookie
-Moment
-Socket IO
-Velocity
-Web3
+- JS Cookie
+- Moment
+- Socket IO
+- Velocity
+- Web3
