@@ -14,7 +14,7 @@ The modules do focus on distributed technologies. Working with web3 tech is exci
 
 [**How to contribute**](https://github.com/valueinstrument/v-alpha-2/wiki/Contribute)
 
-### How modules are structured
+[How modules are structured](https://github.com/valueinstrument/v-alpha-2/wiki/Modules)
 
 ### VCore
 
