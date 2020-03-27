@@ -12,9 +12,9 @@ The modules do focus on distributed technologies. Working with web3 tech is exci
 
 ## Content
 
-[How to **contribute**](https://github.com/valueinstrument/v-alpha-2/wiki/Contribute)
+[How to contribute](https://github.com/valueinstrument/v-alpha-2/wiki/Contribute)
 
-[How **modules** are structured](https://github.com/valueinstrument/v-alpha-2/wiki/Modules)
+[How modules are structured](https://github.com/valueinstrument/v-alpha-2/wiki/Modules)
 
 [VCore](https://github.com/valueinstrument/v-alpha-2/wiki/VCore)
 
