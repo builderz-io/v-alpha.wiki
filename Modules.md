@@ -1,6 +1,8 @@
-All code is structured using the "Model View Presenter" design pattern, wrapped into modules that follow the "Revealing Module Pattern".
+## Introduction
 
-Here is an example for the basic structure of a module, as used a lot in the code base.
+All code is structured using the "Model View Presenter" design pattern, wrapped into modules that follow the "Revealing Module Pattern". Below is an example for the basic structure of a module, as used a lot in the code base.
+
+## Example
 
 ```javascript
 const SomeModule = ( function() {
