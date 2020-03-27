@@ -1,11 +1,15 @@
 ## Introduction
-VCore includes all modules and exposes all their methods, that interact with ledgers, the DOM and the app's state. It also includes useful helper methods. Themes and Plugins can be created in a unified way using VCore. Have a glance over the methods and you can get the gist of what this library does.
+VCore is written in plain Javascript, also known as VanillaJS. It includes all modules and exposes all their methods, that interact with ledgers, the DOM and the app's state and settings. It also includes useful helper methods. Themes and Plugins can be created in a unified way using VCore. Have a glance over the methods and you can get the gist of what this library does.
 
-This library gets and sets things that are needed to deal with data and visualize it. The library also allows to cast things, meaning to create or convert things in-memory. Without exception, the methods in this library abstract functionality using:
+## get, set and cast
+
+VCore gets and sets things that are needed to deal with data and visualize it. The library also allows to cast things, meaning to create or convert things in-memory. It does this by wrapping functionality into methods, that are named starting with, without exception:
 
 - get...
 - set...
 - cast...
+
+Many of these Methods use other clever open source Javascript libraries, see dependencies below, but also use custom written code. For example the methods for DOM manipulation. Creating these wrapper-methods allows to build user interfaces and exchange or add dependencies without effecting what has been build so far.
 
 ## VCore Methods
 
@@ -106,3 +110,11 @@ getAccountState( which );
 
 getContractState();
 ```
+
+## Dependencies
+
+JS Cookie
+Moment
+Socket IO
+Velocity
+Web3
