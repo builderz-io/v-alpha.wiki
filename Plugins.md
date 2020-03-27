@@ -4,7 +4,9 @@ Plugins provided as part of this app are written in plain Javascript, also known
 
 Currently there are a few initial Plugins that provide some important functionality and some fun things to demonstrate the concept of this app.
 
-## Account
+## Available Plugins
+
+### Account
 
 Interacts with ledgers and draws account balance and transaction history.
 
