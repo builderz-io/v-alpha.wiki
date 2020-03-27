@@ -32,11 +32,13 @@ While VCore is split into several logical modules, all methods can still be acce
 
 ```javascript
 // This will animate a DOM element
+
 V.setAnimation( 'page', { height: '560px' }, { duration: 3 } );
 ```
 
 ```javascript
 // This will create a new node and place it into the DOM body
+
 V.setNode( 'body', {
   tag: 'div',
   class: 'body__content',
@@ -47,6 +49,7 @@ V.setNode( 'body', {
 ```javascript
 // This will get an existing entity by a wallet address, which has been
 // previously stored in the app's state (e.g. when the user unlocked a wallet).
+
 const activeAddress = V.getState( 'activeAddress' );
 const entity = await V.getEntity( 'by address', activeAddress );
 ```
