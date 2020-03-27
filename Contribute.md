@@ -7,6 +7,7 @@
 ## DID (Identity)
 
 - Which DID mechanism to use?
+- Which Web-Of-Trust to use?
 
 ## Mapping
 
