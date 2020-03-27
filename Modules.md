@@ -1,4 +1,4 @@
-All code is structured using the "Model View Presenter" concept, wrapped into modules that follow the "Revealing Module Pattern".
+All code is structured using the "Model View Presenter" design pattern, wrapped into modules that follow the "Revealing Module Pattern".
 
 Here is an example for the basic structure of a module, as used a lot in the code base.
 
