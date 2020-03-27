@@ -1,0 +1,1 @@
+VCore includes all modules and exposes all their methods, that interact with ledgers, the DOM and app's state. It also includes useful helper methods.
