@@ -30,22 +30,23 @@ Some methods take a third parameter, when needed. The naming of the parameters m
 
 While VCore is split into several logical modules, all methods can still be accessed through the main module using "V.setOrGetSomething(...)". Below are a few examples.
 
-This will animate a DOM element:
 ```javascript
+// This will animate a DOM element
 V.setAnimation( 'page', { height: '560px' }, { duration: 3 } );
 ```
 
-This will create a new node and place it into the DOM body.
 ```javascript
+// This will create a new node and place it into the DOM body
 V.setNode( 'body', {
   tag: 'div',
   class: 'body__content',
   html: 'Hello V!',
 } );
 ```
-This will get an existing entity by a wallet address, which was previously stored in the app's state (e.g. when the user unlocked a wallet).
 
 ```javascript
+// This will get an existing entity by a wallet address, which has been
+// previously stored in the app's state (e.g. when the user unlocked a wallet).
 const activeAddress = V.getState( 'activeAddress' );
 const entity = await V.getEntity( 'by address', activeAddress );
 ```
