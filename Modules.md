@@ -2,7 +2,7 @@
 
 VCore, Theme and Plugins are structured using the "Model View Presenter" design pattern, wrapped into modules that follow the "Revealing Module Pattern". Below is an example for the basic structure of a module, as used a lot in the code base.
 
-## Example
+## Example for Plugin or Theme Modules
 
 ```javascript
 const SomeModule = ( function() {
@@ -48,6 +48,44 @@ const SomeModule = ( function() {
   return {
     launch: launch,
     draw: draw,
+  };
+
+} )();
+```
+
+## Example for VCore Modules
+
+```javascript
+const VSomeModule = ( function() {
+
+  /**
+   * V Module to get, set or cast something
+   *
+   */
+
+  'use strict';
+
+  const someVariable = 'whatever';
+
+  /* ================== private methods ================= */
+
+  function doSomething() {
+    // do something here when getting or setting something
+  }
+
+  /* ============ public methods and exports ============ */
+
+  function getSomething( which, data ) {
+    // some logic to get something
+  }
+
+  function setSomething( which, data ) {
+    // some logic to set something
+  }
+
+  return {
+    getSomething: getSomething,
+    setSomething: setSomething,
   };
 
 } )();
