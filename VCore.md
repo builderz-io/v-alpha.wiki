@@ -26,6 +26,24 @@ Whereas the 'which' indicates that the expected typeof the parameter is a string
 
 Some methods take a third parameter, when needed. The naming of the parameters may also differ from 'which' and 'data' to provide better indication for what is expected.
 
+## Accessing the Methods
+
+While VCore is split into several logical modules, all methods can still be accessed through the main module using "V.setOrGetSomething(...)". Below are a few examples.
+
+This will animate a DOM element:
+```javascript
+V.setAnimation( 'page', { height: '560px' }, { duration: 3 } );
+```
+
+This will create a new node and place it into the DOM body.
+```javascript
+V.setNode( 'body', {
+  tag: 'div',
+  class: 'body__content',
+  html: 'Hello V!',
+} );
+```
+
 ## Dependencies
 
 - JS Cookie
