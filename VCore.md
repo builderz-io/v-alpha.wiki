@@ -10,7 +10,11 @@ This library gets and sets things that are needed to deal with data and visualiz
 ## VCore Methods
 
 ```javascript
-// Note that this list may lag behind the latest commits, as the library is in active development
+
+/**
+ * Note that this list may lag behind the latest commits, 
+ * as the library is in active development
+ */
 
 // Functionality
 
