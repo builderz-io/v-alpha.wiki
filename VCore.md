@@ -22,6 +22,9 @@ setOrGetSomething( 'which thing', {
   and: 'settings'
 } );
 ```
+Whereas the 'which' indicates that the expected typeof the parameter is a string, and the 'data' an Object.
+
+Some methods take a third parameter, when needed. The naming of the parameters may also differ from 'which' and 'data' to provide better indication for what is expected.
 
 ## VCore Methods
 
