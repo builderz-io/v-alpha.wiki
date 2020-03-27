@@ -43,6 +43,12 @@ V.setNode( 'body', {
   html: 'Hello V!',
 } );
 ```
+This will get an existing entity by a wallet address, which was previously stored in the app's state (e.g. when the user unlocked a wallet).
+
+```javascript
+const activeAddress = V.getState( 'activeAddress' );
+const entity = await V.getEntity( 'by address', activeAddress );
+```
 
 ## Dependencies
 
