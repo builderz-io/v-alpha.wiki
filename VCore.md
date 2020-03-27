@@ -1,1 +1,1 @@
-VCore includes all modules and exposes all their methods, that interact with ledgers, the DOM and app's state. It also includes useful helper methods.
+VCore includes all modules and exposes all their methods, that interact with ledgers, the DOM and the app's state. It also includes useful helper methods. Using VCore, Themes and Plugins can be created in a unified way.
