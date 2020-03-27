@@ -13,11 +13,24 @@ Many of these Methods use other clever open source Javascript libraries, see dep
 
 ## Entities
 
-VCore provides a concept for user name creation. When a user enters a new name for their own account or an associated account, the name is cast with a unique 4-digit tag (#3464), following some rules for readability.
+VCore provides a concept for user name creation. When a user enters a new name for their own account or an associated account, the name is cast with a unique 4-digit tag (#3464), following some rules for readability. The `setEntity` method in `v-entity.js` is responsible for this.
 
 ## Chat message interpreter
 
-VCore can interpret chat messages as transaction. The `setRoute` method is responsible for this.
+VCore can interpret chat messages as transaction. Like a bot. The `setRoute` method in `v-route.js` is responsible for this.
+
+A message such as "Hello Peter" will just be a message, whereas the message "send 175 to Peter Pan #4686 for homemade cottage cheese" will be transformed into:
+
+```javascript
+// Transaction Object
+{
+sender: sender,
+recipient: 'Peter Pan #4686',
+amount: 175,
+reference: 'homemade cottage cheese'
+}
+
+```
 
 ## Method Parameters
 
