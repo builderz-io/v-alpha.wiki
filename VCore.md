@@ -7,9 +7,11 @@ This library gets and sets things that are needed to deal with data and visualiz
 - set...
 - cast...
 
-## VCore Methods*
+## VCore Methods
 
 ```javascript
+// Note that this list may lag behind the latest commits, as the library is in active development
+
 // Functionality
 
 setRoute( which, data );
@@ -100,5 +102,3 @@ getAccountState( which );
 
 getContractState();
 ```
-
-*this list may lag behind the latest commits, as the library is in active development
