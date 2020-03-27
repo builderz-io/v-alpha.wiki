@@ -31,7 +31,7 @@ Some methods take a third parameter, when needed. The naming of the parameters m
 While VCore is split into several logical modules, all methods can still be accessed through the main module using "V.setOrGetSomething(...)". Below are a few examples.
 
 ```javascript
-// This will animate a DOM element
+// This will animate the "page" DOM element, giving it a new hight over 750 ms.
 
 V.setAnimation( 'page', { height: '560px' }, { duration: 3 } );
 ```
