@@ -1,5 +1,13 @@
 # ToDo
 
+## Joining 
+
+- Get the process for joining with a wallet or creating a new wallet straight (also related to DID)
+
+## DID (Identity)
+
+- Which DID mechanism to use?
+
 ## Mapping
 
 - Extent the map functionality and layout to nicely display entities and be able to interact with them
