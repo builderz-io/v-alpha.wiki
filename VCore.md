@@ -34,7 +34,7 @@ Some methods take a third parameter, when needed. The naming of the parameters m
 - Velocity
 - Web3
 
-## VCore Methods
+## VCore List of Methods
 
 ```javascript
 
