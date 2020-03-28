@@ -132,7 +132,7 @@ async function drawUserName() {
 
 // Functionality
 
-setRoute( which, data );
+setEndpoint( which, data );
 
 getEntity( which, data );
 
