@@ -17,6 +17,10 @@
 
 - Integrate a basic person to person chat
 
+## Routing and Profile Pages
+
+- Integrate Vanilla JS routing, starting with a profile component
+
 ## Transaction
 
 - enable token transactions
