@@ -9,7 +9,28 @@ VCore gets and sets things that are needed to deal with data and visualize it. T
 - set...
 - cast...
 
-Many of these Methods use other clever open source Javascript libraries, see dependencies below, but also use custom written code. For example the methods for DOM manipulation. Creating these wrapper-methods allows to build user interfaces and exchange or add dependencies without effecting what has been build so far. The wrappers somewhat "normalize" all frameworks to be accessible through the same syntax.
+Many of these Methods use other clever open source Javascript libraries, see dependencies below, but also use custom written code. For example the methods for DOM manipulation. Creating these wrapper-methods allows to build user interfaces and exchange or add dependencies without effecting what has been build so far. 
+
+The wrappers somewhat "normalize" all frameworks to be accessible through the same syntax. Take these examples:
+
+```javascript
+web3.eth.sendTransaction( txObject ) 
+
+// becomes 
+setEtherTransaction( data )
+```
+
+```javascript
+new Promise( resolve => {
+  socket.emit( which, data, function( res ) {
+    resolve( res );
+  } );
+} );
+
+// becomes
+getData( which, data, ledger )
+
+```
 
 ## Entities
 
