@@ -14,20 +14,22 @@ Many of these Methods use other clever open source Javascript libraries, see dep
 The wrappers somewhat "normalize" all frameworks to be accessible through the same syntax. Take these examples:
 
 ```javascript
+// this
 web3.eth.sendTransaction( txObject ) 
 
-// becomes 
+// is accessible via 
 setEtherTransaction( data )
 ```
 
 ```javascript
+// this
 new Promise( resolve => {
   socket.emit( which, data, function( res ) {
     resolve( res );
   } );
 } );
 
-// becomes
+// is accessible via 
 getData( which, data, ledger )
 
 ```
