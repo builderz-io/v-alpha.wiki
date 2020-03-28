@@ -191,7 +191,7 @@ getNetwork( which );
 
 // Web3
 
-getWeb3Provider();
+setActiveAddress();
 
 getAccountState( which );
 
