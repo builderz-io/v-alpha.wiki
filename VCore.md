@@ -148,13 +148,13 @@ setTransaction( which, data, whichLedger );
 
 // DOM
 
-castNode( data ); // also as shorthand: cN( data )
+castNode( data ); // also as shorthand: cN( ... );
 
-setNode( targetNode, data ); // also as shorthand: sN( targetNode, data )
+setNode( targetNode, data ); // also as shorthand: sN( ... );
 
-getNode( which );
+getNode( which ); // also as shorthand: gN( ... );
 
-setAnimation( targetNode, css, options );
+setAnimation( targetNode, css, options ); // also as shorthand: sA( ... );
 
 setStyle( whichId, data );
 
