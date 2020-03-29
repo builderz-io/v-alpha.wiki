@@ -1,4 +1,4 @@
-# Welcome to the v-alpha-2 documentation!
+# Welcome to the V-Alpha-2 documentation!
 
 This wiki includes the documentation for the second prototype of the Value Instrument app. It will be build and kept up to date as well as possible.
 
