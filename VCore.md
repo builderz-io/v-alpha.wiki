@@ -222,5 +222,7 @@ getAccountState( which );
 
 getContractState();
 
+setAddressVerification( which );
+
 setEtherTransaction( data );
 ```
