@@ -2,11 +2,11 @@
 
 This wiki includes the documentation for the second prototype of the Value Instrument app. It will be build and kept up to date as well as possible.
 
-## The App
+## Build Apps
 
-The app consists of plain Javascript modules, that aim to make the development of user interfaces (UIs) a shared and collaborative experience. Hence, the app is not only one app, its more like a collection of methods, providing a unified syntax to make use of existing libraries, connect to classic databases as well as new distributed ledger technologies.
+This repository consists of plain Javascript modules, that aim to make the development of user interfaces (UIs) a shared and collaborative experience. Hence, the app presented at "Alpha 2" is not only one app, its more like a collection of methods, providing a unified syntax to make use of existing libraries, connect to classic databases as well as new distributed ledger technologies.
 
-## dApps
+## Build dApps
 
 The modules do focus on distributed technologies. Working with web3 tech is exciting, but this is not the only purpose of this app.
 
