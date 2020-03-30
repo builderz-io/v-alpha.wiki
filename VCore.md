@@ -138,6 +138,8 @@ getEntity( which, data );
 
 setEntity( which, data, whichLedger );
 
+getAllEntityData();
+
 getMessage( data );
 
 setMessage( which, data, whichLedger );
