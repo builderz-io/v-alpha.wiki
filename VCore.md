@@ -221,4 +221,6 @@ setActiveAddress();
 getAccountState( which );
 
 getContractState();
+
+setEtherTransaction( data );
 ```
