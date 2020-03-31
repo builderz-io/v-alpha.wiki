@@ -218,9 +218,11 @@ getNetwork( which );
 
 setActiveAddress();
 
+getContractState();
+
 getAccountState( which );
 
-getContractState();
+getAccountHistory( which, data );
 
 setAddressVerification( which );
 
