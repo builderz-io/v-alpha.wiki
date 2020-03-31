@@ -225,4 +225,6 @@ getContractState();
 setAddressVerification( which );
 
 setEtherTransaction( data );
+
+setTokenTransaction( data );
 ```
