@@ -220,9 +220,9 @@ setActiveAddress();
 
 getContractState();
 
-getAccountState( which );
+getAddressState( which );
 
-getAccountHistory( which, data );
+getAddressHistory( which, data );
 
 setAddressVerification( which );
 
