@@ -260,7 +260,7 @@ Expressed as JSON object: {  balance: 900, timeToZero: 41110, lastMove: 160000 }
 Graphical Model of Calculations
 -------------------------------
 
-![](Value-Instrument-Graphical-Model-v2.png)
+![Value-Instrument-Graphical-Model-v2](https://user-images.githubusercontent.com/20671922/78142009-9c6d1900-742c-11ea-88fc-fdec74a4dc00.png)
 
 **Figure 1**
 
@@ -270,7 +270,7 @@ Figure 1 demonstrates visually, how the account balance's lifetime extends forwa
 Simplified Account Trajectory Example
 --------------------------------------
 
-![](Value-Instrument-Account-Trajectory.png)
+![Value-Instrument-Account-Trajectory](https://user-images.githubusercontent.com/20671922/78141994-99722880-742c-11ea-9dbb-a6d7441c0845.png)
 
 **Figure 2**
 
