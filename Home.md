@@ -22,6 +22,13 @@ The modules do focus on distributed technologies. Working with web3 tech is exci
 
 [VPlugins](https://github.com/valueinstrument/v-alpha-2/wiki/VPlugins)
 
+[VToken](https://github.com/valueinstrument/v-alpha-2/wiki/VToken)
+
+## TL;DR
+
+[Token White Paper](https://github.com/valueinstrument/v-alpha-2/wiki/VToken-White-Paper)
+
+
 
 ## Intro Video
 
