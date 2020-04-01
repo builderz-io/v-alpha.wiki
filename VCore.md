@@ -113,7 +113,7 @@ async function drawUserName() {
 }
 ```
 
-## Dependencies
+## VCore Dependencies
 
 - JS Cookie
 - Moment
