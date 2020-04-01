@@ -20,7 +20,7 @@ The modules do focus on distributed technologies. Working with web3 tech is exci
 
 [VTheme](https://github.com/valueinstrument/v-alpha-2/wiki/VTheme)
 
-[Plugins](https://github.com/valueinstrument/v-alpha-2/wiki/Plugins)
+[VPlugins](https://github.com/valueinstrument/v-alpha-2/wiki/VPlugins)
 
 
 ## Intro Video
