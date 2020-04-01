@@ -10,7 +10,7 @@
 
 ## Known issues
 
-When using Truffle with MetaMask, MetaMask has to be reinstalled every time Truffle is restarted (as of April 2020).
+*as of April 2020* - When using Truffle with MetaMask, MetaMask has to be reinstalled every time Truffle is restarted, otherwise transactions will fail. This is possibly due to nonce difference. Reinstalling MetaMask resets the nonce.
 
 ## Setup
 
