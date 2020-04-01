@@ -8,7 +8,7 @@
 - **[Metamask browser extention](https://metamask.io/)** if you want to use Truffle with a wallet
 
 
-## Note
+## Known issues
 
 When using Truffle with MetaMask, MetaMask has to be reinstalled every time Truffle is restarted (as of April 2020).
 
