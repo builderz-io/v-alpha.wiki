@@ -8,11 +8,7 @@ VTheme currently features a bunch of modules to draw the skeleton of an app, whi
 
 ### Canvas Module
 
-The Canvas module launches everything needed for the app to function and draws the first views. This module is called first by the V.kicksAss() function call in app.html
-
-### Content Modules
-
-The Content Modules create the app's structure (page, feature section, etc ...)
+The Canvas module launches everything needed for the app to function and draws the first views. This module is called first by the `V.kicksAss()` function call in app.html. The Canvas Module includes also the Content Modules that create the app's structure (page, feature section, etc ...).
 
 ### Interaction Modules
 
