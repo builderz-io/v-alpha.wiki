@@ -1,3 +1,5 @@
+## Smart Contract Walkthrough
+
 ## Constructor
 
 Each community deploys their own instance of the contract.
