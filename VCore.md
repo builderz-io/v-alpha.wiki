@@ -216,6 +216,10 @@ getNetwork( which );
 
 // Web3
 
+set3Box( which, data );
+
+get3Box( which );
+
 setActiveAddress();
 
 getContractState();
