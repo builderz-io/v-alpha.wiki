@@ -134,7 +134,7 @@ async function drawUserName() {
 
 setEndpoint( which, data );
 
-getEntity( which, data );
+getEntity( which );
 
 setEntity( which, data, whichLedger );
 
