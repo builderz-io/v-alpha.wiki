@@ -136,7 +136,7 @@ setEndpoint( which, data );
 
 getEntity( which );
 
-setEntity( which, data, whichLedger );
+setEntity( which, data );
 
 getAllEntityData();
 
