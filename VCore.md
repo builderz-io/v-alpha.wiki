@@ -142,11 +142,11 @@ getAllEntityData();
 
 getMessage( data );
 
-setMessage( which, data, whichLedger );
+setMessage( which, data );
 
 getTransaction( data );
 
-setTransaction( which, data, whichLedger );
+setTransaction( which, data );
 
 // DOM
 
@@ -168,9 +168,9 @@ castRemToPixel( remValue );
 
 // Ledgers
 
-setData( which, data );
+setData( which, data, whichLedger );
 
-getData( which, data );
+getData( which, data, whichLedger );
 
 // State
 
