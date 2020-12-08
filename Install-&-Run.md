@@ -14,4 +14,4 @@
 
 ## Setup
 
-... documented soon ...
+Please see the INSTALL file in the main repository.
