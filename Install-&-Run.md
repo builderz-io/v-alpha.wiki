@@ -10,7 +10,7 @@
 
 ## Known issues
 
-*as of April 2020* - When using Truffle with MetaMask, MetaMask has to be reinstalled every time Truffle is restarted, otherwise transactions will fail. This is possibly due to nonce difference. Reinstalling MetaMask resets the nonce.
+*as of December 2020* - When using Truffle with MetaMask, MetaMask has to be reset every time Truffle is restarted, otherwise transactions will fail. This is possibly due to nonce difference. You can reset MetaMask under Settings > Extended Settings > Reset Account.
 
 ## Setup
 
