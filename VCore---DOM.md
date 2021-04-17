@@ -15,7 +15,8 @@ V.castNode( {
       class: 'txt-center',
       html: 'Hello world!',
     } );
-
+```
+```
 /** shorthand */
 
 V.cN( {
@@ -23,7 +24,8 @@ V.cN( {
       c: 'txt-center',
       h: 'Hello world!',
     } );
-
+```
+```
 /** using variables */
 
 const textContent = 'Hello world!';
@@ -33,8 +35,6 @@ V.cN( {
       c: 'txt-center',
       h: textContent,
     } );
-
-
 ```
 
 Here is an advanced example. This SVG
