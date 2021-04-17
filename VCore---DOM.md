@@ -1,6 +1,6 @@
 This page is an introduction to the DOM node creation method in VCore.
 
-For example, this paragraph
+Let's start with an example. This paragraph
 
 ```
 <p class="text-center">Hello world!</p>
@@ -14,7 +14,7 @@ V.castNode( {
       tag: 'p',
       class: 'txt-center',
       html: 'Hello world!',
-    }
+    } );
 
 /** shorthand */
 
@@ -22,7 +22,7 @@ V.cN( {
       t: 'p',
       c: 'txt-center',
       h: 'Hello world!',
-    }
+    } );
 
 /** using variables */
 
@@ -32,12 +32,12 @@ V.cN( {
       t: 'p',
       c: 'txt-center',
       h: textContent,
-    }
+    } );
 
 
 ```
 
-For example, this SVG
+Here is an advanced example. This SVG
 
 ```
 <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
