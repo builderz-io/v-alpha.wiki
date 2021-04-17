@@ -1,4 +1,4 @@
-This page is an introduction to the DOM node creation method in VCore.
+# Introduction to the DOM node creation method in VCore
 
 Let's start with an example. This paragraph
 
@@ -83,3 +83,39 @@ V.cN( {
     } );
 
 ```
+
+## Nested Nodes
+
+``` 
+/** a single nested node  */
+
+V.cN( {
+      t: 'p',
+      c: 'txt-center',
+      h: {
+         t: 'span',
+         c: 'blue',
+         h: 'Hello world!',
+        },
+    } );
+
+/** several nested nodes  */
+
+V.cN( {
+      t: 'p',
+      c: 'txt-center',
+      h: [
+        {
+         t: 'span',
+         c: 'blue',
+         h: 'Hello world!',
+        },
+        {
+         t: 'span',
+         c: 'green',
+         h: 'Plant more trees!',
+        },
+        ...
+      ]
+    } );
+``` 
