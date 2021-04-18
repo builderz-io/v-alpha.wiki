@@ -1,5 +1,7 @@
 # Introduction to the DOM node creation method in VCore
 
+View the [method here](https://github.com/valueinstrument/v-alpha-2/blob/67480c22fee15b692e64baecdeba0885989b1e88/web-interface/app/vcore/src/dom/v-dom.js#L54)
+
 Let's start with an example. This paragraph
 
 ```
@@ -98,6 +100,8 @@ V.cN( {
          h: 'Hello world!',
         },
     } );
+``` 
+``` 
 
 /** several nested nodes  */
 
@@ -118,4 +122,57 @@ V.cN( {
         ...
       ]
     } );
+``` 
+``` 
+/** nested nested nodes  */
+
+V.cN( {
+      t: 'div',
+      h: {
+         t: 'p',
+         h: {
+            t: 'span',
+            h: 'Plant more trees!',
+          },
+        },
+    } );
+``` 
+## Main method (the node constructor):
+
+``` 
+V.castNode( object ) or V.cN( object )
+``` 
+## The object and its keys
+
+### tag
+``` 
+{
+ t: 'div' or tag: 'div'
+}
+``` 
+### class
+``` 
+{
+ c: 'blue' or class: 'blue' or classes: 'blue center'
+}
+``` 
+### content
+``` 
+<div>the stuff that goes here</div>
+``` 
+String-type will use textContent and create text, an Object-type will create a nested node.
+
+``` 
+{
+ h: 'Hello World' or html: 'Hello World'
+}
+``` 
+or
+``` 
+{
+ h: {
+  t: 'div'
+  h: 'A nested node'
+ }
+}
 ``` 
