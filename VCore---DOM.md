@@ -153,7 +153,7 @@ V.castNode( object ) or V.cN( object )
 ### classes [c, class, classes]
 ``` 
 {
- c: 'blue' or class: 'blue' or classes: 'blue center'
+ c: 'blue center' or class: 'blue' or classes: 'blue center'
 }
 ``` 
 ### content [h, html]
