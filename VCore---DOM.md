@@ -144,19 +144,19 @@ V.castNode( object ) or V.cN( object )
 ``` 
 ## The object and its keys
 
-### tag
+### tags [t, tag]
 ``` 
 {
- t: 'div' or tag: 'div'
+ t: 'div' or tag: 'div' // 'p', 'span', 'button', 'somecustomtag', etc ...
 }
 ``` 
-### class
+### classes [c, class, classes]
 ``` 
 {
  c: 'blue' or class: 'blue' or classes: 'blue center'
 }
 ``` 
-### content
+### content [h, html]
 ``` 
 <div>the stuff that goes here</div>
 ``` 
@@ -173,6 +173,16 @@ or
  h: {
   t: 'div'
   h: 'A nested node'
+ }
+}
+``` 
+### attributes [a, attribute, attributes]
+The attribute key calls .setAttribute and can therefore be used to add any attribute. It's a "catch-all", to use especially for those attributes that do not have their own key defined here (like 'class').
+``` 
+{
+ a: {
+   type: 'checkbox',
+   checked: true
  }
 }
 ``` 
