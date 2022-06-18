@@ -38,6 +38,15 @@
 
 The app-development.html file includes the settings-object, in which endpoints, plugins and other things can be set.
 
-In order to make local development easier, we provide a test-database, which can be accessed using the follwoing setting:
+- In order to make local development easier, we provide a test-database, which can be accessed using the follwoing setting:
 
 ``` namespaceEndpoint: 'firebase-development' ```  
+
+- The app shows a logger and reset button on the left side in development mode, and also behaves slightly different to make development and testing faster. This can be disabled with:
+
+``` devMode: false ``` 
+
+
+
+
+
