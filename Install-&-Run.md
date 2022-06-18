@@ -1,9 +1,9 @@
-# How to run the UI locally
+# How to run the User Interface locally
 
 ## Prerequisites
 
-- **[NodeJS/npm](https://nodejs.org/)** to start the local servers for the Entity Store and Interface
-- **[Metamask browser extention](https://metamask.io/)** if you want to test with a wallet
+- **[NodeJS/npm](https://nodejs.org/)** to start the local server for the User Interface
+- **[Metamask browser extention](https://metamask.io/)** if you want to test the User Interface with a wallet
 
 
 ## Setup
