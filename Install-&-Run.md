@@ -28,6 +28,9 @@
 
 ``` node server-ui ``` 
 
+6. Open app in browser of choice 
+
+``` http://localhost:4021/ ``` 
 
 ## UI Settings
 
