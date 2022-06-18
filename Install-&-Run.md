@@ -10,6 +10,8 @@
 
 1. Clone the v-alpha repository 
 
+``` git clone https://github.com/valueinstrument/v-alpha.git ``` 
+
 2. Navigate to the web-interface folder
 
 ``` cd web-interface ```
