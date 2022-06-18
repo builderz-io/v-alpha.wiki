@@ -32,6 +32,8 @@
 
 ``` http://localhost:4021/ ``` 
 
+7. Add yourself and some more demo entries like a "Business" 
+
 ## UI Settings
 
 The app-development.html file includes the settings-object, in which endpoints, plugins and other things can be set.
